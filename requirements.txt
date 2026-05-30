@@ -1,0 +1,8 @@
+# ── Core ─────────────────────────────────────────────────────────────
+openai-whisper
+torch
+customtkinter
+
+# ── Already bundled with Whisper / standard lib, listed for clarity ──
+# ffmpeg-python   (not needed — we call ffmpeg directly via subprocess)
+# numpy           (installed as a Whisper dependency)
